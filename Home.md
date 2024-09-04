@@ -1,1 +1,18 @@
-Welcome to the standard-development-process-python wiki!
+# 社内開発標準
+
+## 全体図
+
+## フェーズ毎の概要
+
+### 要件定義
+
+### 設計
+
+#### 基本設計
+
+#### 詳細設計
+
+### 実装・試験（UT/IT）
+
+### E2E試験について
+
